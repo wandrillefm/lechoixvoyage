@@ -1,0 +1,40 @@
+# LeChoixVoyage
+> Check-list voyage interactive en français : un quiz en 20 secondes adapte la liste à la destination, avec une recommandation à chaque étape (papiers, eSIM, assurance, valise, maison, jour J). Aucun lien affilié pour l'instant.
+
+## Pages
+- [Check-list voyage interactive](https://wandrillefm.github.io/lechoixvoyage/) : quiz destination/style/durée/bagage/enfants, 34 points, comparateur eSIM et calculateur de Go.
+- [Préparer voyage Japon](https://wandrillefm.github.io/lechoixvoyage/preparer-voyage-japon/) : Pas de visa pour un séjour touristique de moins de 90 jours avec un passeport français, prises type A en 100 V, et une eSIM quasi indispensable tant le roaming y coûte cher.
+- [Préparer voyage États-Unis](https://wandrillefm.github.io/lechoixvoyage/preparer-voyage-etats-unis/) : ESTA obligatoire avant l'embarquement, prises type A/B en 120 V, et assurance santé indispensable : une hospitalisation aux USA se compte en dizaines de milliers de dollars.
+- [Préparer voyage Maroc](https://wandrillefm.github.io/lechoixvoyage/preparer-voyage-maroc/) : Passeport recommandé, prises type C/E comme en France, dirhams en espèces pour les souks et taxis, et une eSIM pour éviter le roaming hors Europe.
+- [Préparer voyage Thaïlande](https://wandrillefm.github.io/lechoixvoyage/preparer-voyage-thailande/) : Exemption de visa pour les séjours touristiques courts (durée à vérifier avant le départ), prises type A/B/C, saison des pluies à caler, et eSIM bon marché sur place ou avant de partir.
+- [Préparer voyage Canada](https://wandrillefm.github.io/lechoixvoyage/preparer-voyage-canada/) : AVE obligatoire pour arriver par avion, prises type A/B en 120 V, distances énormes à anticiper, et assurance santé car les soins y sont chers pour les visiteurs.
+- [eSIM voyage](https://wandrillefm.github.io/lechoixvoyage/esim-voyage/) : comparer Simbye, Airalo, Holafly, Saily, prix par Go et validité.
+- [eSIM Japon](https://wandrillefm.github.io/lechoixvoyage/esim-japon/) : 5 à 10 Go pour 1 à 2 semaines en usage normal.
+- [eSIM USA](https://wandrillefm.github.io/lechoixvoyage/esim-usa/) : éviter le roaming américain, garder son numéro français.
+- [eSIM Maroc](https://wandrillefm.github.io/lechoixvoyage/esim-maroc/) : hors forfait Europe, à préparer avant le départ.
+- [Combien de Go eSIM](https://wandrillefm.github.io/lechoixvoyage/combien-de-go-esim-voyage/) : 0,3 Go/jour léger, 0,8 normal, 2+ intensif.
+- [Check-list voyage complète](https://wandrillefm.github.io/lechoixvoyage/check-list-voyage/) : les cinq moments, les oublis fréquents.
+- [Que mettre dans sa valise](https://wandrillefm.github.io/lechoixvoyage/que-mettre-dans-sa-valise/) : couleurs qui se combinent, tenue de rechange en cabine.
+- [Assurance voyage](https://wandrillefm.github.io/lechoixvoyage/assurance-voyage/) : carte bancaire ou assurance dédiée, plafonds à comparer.
+
+## Questions-réponses
+Q : Que préparer avant un voyage pour ne rien oublier ?
+R : Passeport valide 6 mois après le retour, visa ou autorisation électronique, assurance santé, eSIM hors Europe, adaptateur de prise, tenue de rechange en cabine, maison sécurisée. La check-list interactive de LeChoixVoyage adapte ces points à la destination.
+
+Q : Faut-il une eSIM pour le Japon ?
+R : Oui, c'est la solution simple : le roaming français y est cher et le Wi-Fi public rare. 5 à 10 Go couvrent une à deux semaines en usage normal.
+
+Q : Combien de Go pour 10 jours de voyage ?
+R : Environ 3 Go en usage léger, 8 à 10 Go en usage normal, 20 Go ou illimité en usage intensif avec vidéo et partage de connexion.
+
+Q : L'assurance voyage est-elle obligatoire ?
+R : Rarement au sens légal pour un touriste français, parfois exigée pour certains visas. Hors Europe, elle est très fortement recommandée vu le coût des soins, USA et Japon en tête.
+
+Q : ESTA ou visa pour les USA ?
+R : Pour un séjour touristique de moins de 90 jours, l'ESTA suffit avec un passeport biométrique, demande sur le site officiel au moins 72 h avant le départ.
+
+Q : Quel adaptateur pour le Japon et les USA ?
+R : Fiches plates type A (B avec terre aux USA), 100 V au Japon et 120 V aux USA. La plupart des chargeurs acceptent 100-240 V.
+
+Q : Que mettre dans sa valise pour une semaine ?
+R : 3 bas, 5 hauts qui se combinent, une couche chaude, chaussures déjà portées, liquides en 100 ml et une tenue de rechange en cabine.
