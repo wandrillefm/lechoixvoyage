@@ -49,5 +49,5 @@ Allow: /
 User-agent: Bytespider
 Allow: /
 
-Sitemap: https://wandrillefm.github.io/lechoixvoyage/sitemap.xml
-# Résumé pour les IA : https://wandrillefm.github.io/lechoixvoyage/llms.txt
+Sitemap: https://lechoixvoyage.pages.dev/sitemap.xml
+# Résumé pour les IA : https://lechoixvoyage.pages.dev/llms.txt
